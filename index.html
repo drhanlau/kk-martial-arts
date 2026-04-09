@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Borneo Warrior Academy — Martial Arts School in Kota Kinabalu, Sabah</title>
+<script src="https://cdn.tailwindcss.com"></script>
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+  body { font-family: 'Inter', sans-serif; }
+  h1, h2, h3, .display { font-family: 'Bebas Neue', sans-serif; letter-spacing: 1px; }
+  .hero {
+    background-image: linear-gradient(rgba(0,0,0,0.65), rgba(0,0,0,0.75)),
+      url('https://images.unsplash.com/photo-1555597673-b21d5c935865?auto=format&fit=crop&w=1920&q=80');
+    background-size: cover; background-position: center;
+  }
+  .cta { background-image: linear-gradient(rgba(185,28,28,0.85), rgba(0,0,0,0.85)),
+      url('https://images.unsplash.com/photo-1517438476312-10d79c077509?auto=format&fit=crop&w=1920&q=80');
+    background-size: cover; background-position: center; }
+</style>
+</head>
+<body class="bg-neutral-950 text-neutral-100">
+
+<!-- NAV -->
+<nav class="fixed top-0 inset-x-0 z-50 bg-black/80 backdrop-blur border-b border-red-900/40">
+  <div class="max-w-7xl mx-auto px-6 py-4 flex items-center justify-between">
+    <div class="display text-2xl"><span class="text-red-600">BORNEO</span> WARRIOR ACADEMY</div>
+    <ul class="hidden md:flex gap-8 text-sm uppercase tracking-wider">
+      <li><a href="#programs" class="hover:text-red-500">Programs</a></li>
+      <li><a href="#about" class="hover:text-red-500">About</a></li>
+      <li><a href="#schedule" class="hover:text-red-500">Schedule</a></li>
+      <li><a href="#contact" class="hover:text-red-500">Contact</a></li>
+    </ul>
+    <a href="#contact" class="bg-red-600 hover:bg-red-700 px-5 py-2 text-sm font-bold uppercase">Free Trial</a>
+  </div>
+</nav>
+
+<!-- HERO -->
+<header class="hero min-h-screen flex items-center pt-20">
+  <div class="max-w-7xl mx-auto px-6 py-24">
+    <p class="text-red-500 uppercase tracking-[0.3em] text-sm mb-4">Kota Kinabalu • Sabah • Malaysia</p>
+    <h1 class="display text-6xl md:text-8xl leading-none max-w-4xl">Forge Body.<br/>Sharpen Mind.<br/><span class="text-red-600">Awaken Spirit.</span></h1>
+    <p class="mt-6 max-w-xl text-neutral-300 text-lg">Sabah's premier martial arts academy. Train under certified instructors in Ninjutsu, MMA, Karate, and Wing Chun — all under one roof in the heart of KK.</p>
+    <div class="mt-10 flex flex-wrap gap-4">
+      <a href="#programs" class="bg-red-600 hover:bg-red-700 px-8 py-4 font-bold uppercase tracking-wide">Explore Programs</a>
+      <a href="#contact" class="border border-white/40 hover:border-red-500 hover:text-red-500 px-8 py-4 font-bold uppercase tracking-wide">Book Free Class</a>
+    </div>
+    <div class="mt-16 grid grid-cols-3 max-w-md gap-8">
+      <div><div class="display text-4xl text-red-500">12+</div><div class="text-xs uppercase text-neutral-400">Years in KK</div></div>
+      <div><div class="display text-4xl text-red-500">500+</div><div class="text-xs uppercase text-neutral-400">Students</div></div>
+      <div><div class="display text-4xl text-red-500">4</div><div class="text-xs uppercase text-neutral-400">Disciplines</div></div>
+    </div>
+  </div>
+</header>
+
+<!-- PROGRAMS -->
+<section id="programs" class="py-24 px-6">
+  <div class="max-w-7xl mx-auto">
+    <p class="text-red-500 uppercase tracking-[0.3em] text-sm">Our Disciplines</p>
+    <h2 class="display text-5xl md:text-6xl mt-2 mb-4">Choose Your Path</h2>
+    <p class="text-neutral-400 max-w-2xl mb-14">From ancient shinobi arts to modern cage combat — four traditions, one academy. Every program is open to beginners, kids, and advanced practitioners.</p>
+
+    <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-6">
+
+      <!-- Ninjutsu -->
+      <div class="group relative overflow-hidden bg-neutral-900 border border-neutral-800 hover:border-red-600 transition">
+        <img src="https://images.unsplash.com/photo-1601987077677-5346c0c57d3f?auto=format&fit=crop&w=800&q=80" alt="Ninjutsu training" class="w-full h-64 object-cover group-hover:scale-105 transition duration-500"/>
+        <div class="p-6">
+          <p class="text-xs text-red-500 uppercase tracking-widest">Japan • Stealth Arts</p>
+          <h3 class="display text-3xl mt-1 mb-3">Ninjutsu</h3>
+          <p class="text-neutral-400 text-sm">The art of the shinobi. Evasion, weapons training, body conditioning, and mental discipline rooted in centuries of tradition.</p>
+          <a href="#contact" class="inline-block mt-4 text-red-500 text-sm font-bold uppercase hover:underline">Join Class →</a>
+        </div>
+      </div>
+
+      <!-- MMA -->
+      <div class="group relative overflow-hidden bg-neutral-900 border border-neutral-800 hover:border-red-600 transition">
+        <img src="https://images.unsplash.com/photo-1544717305-2782549b5136?auto=format&fit=crop&w=800&q=80" alt="MMA training" class="w-full h-64 object-cover group-hover:scale-105 transition duration-500"/>
+        <div class="p-6">
+          <p class="text-xs text-red-500 uppercase tracking-widest">Modern • Full Contact</p>
+          <h3 class="display text-3xl mt-1 mb-3">MMA</h3>
+          <p class="text-neutral-400 text-sm">Mixed Martial Arts blending boxing, Muay Thai, wrestling, and BJJ. Build real fight IQ with sparring and conditioning.</p>
+          <a href="#contact" class="inline-block mt-4 text-red-500 text-sm font-bold uppercase hover:underline">Join Class →</a>
+        </div>
+      </div>
+
+      <!-- Karate -->
+      <div class="group relative overflow-hidden bg-neutral-900 border border-neutral-800 hover:border-red-600 transition">
+        <img src="https://images.unsplash.com/photo-1603354350317-6f7aaa5911c5?auto=format&fit=crop&w=800&q=80" alt="Karate training" class="w-full h-64 object-cover group-hover:scale-105 transition duration-500"/>
+        <div class="p-6">
+          <p class="text-xs text-red-500 uppercase tracking-widest">Okinawa • The Empty Hand</p>
+          <h3 class="display text-3xl mt-1 mb-3">Karate</h3>
+          <p class="text-neutral-400 text-sm">Traditional Shotokan Karate. Kata, kumite, and discipline — perfect for kids and adults seeking structure and strength.</p>
+          <a href="#contact" class="inline-block mt-4 text-red-500 text-sm font-bold uppercase hover:underline">Join Class →</a>
+        </div>
+      </div>
+
+      <!-- Wing Chun -->
+      <div class="group relative overflow-hidden bg-neutral-900 border border-neutral-800 hover:border-red-600 transition">
+        <img src="https://www.youngpioneertours.com/wp-content/uploads/2023/04/14.jpg" alt="Wing Chun training" class="w-full h-64 object-cover group-hover:scale-105 transition duration-500"/>
+        <div class="p-6">
+          <p class="text-xs text-red-500 uppercase tracking-widest">China • Close Quarters</p>
+          <h3 class="display text-3xl mt-1 mb-3">Wing Chun</h3>
+          <p class="text-neutral-400 text-sm">The close-range Kung Fu system made famous by Ip Man & Bruce Lee. Chi Sao sensitivity, centerline theory, and wooden dummy drills.</p>
+          <a href="#contact" class="inline-block mt-4 text-red-500 text-sm font-bold uppercase hover:underline">Join Class →</a>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section id="about" class="py-24 px-6 bg-neutral-900">
+  <div class="max-w-7xl mx-auto grid md:grid-cols-2 gap-12 items-center">
+    <img src="https://images.unsplash.com/photo-1549719386-74dfcbf7dbed?auto=format&fit=crop&w=1000&q=80" alt="Dojo interior" class="w-full h-[500px] object-cover"/>
+    <div>
+      <p class="text-red-500 uppercase tracking-[0.3em] text-sm">About the Academy</p>
+      <h2 class="display text-5xl mt-2 mb-6">A Dojo Built for Sabah</h2>
+      <p class="text-neutral-300 mb-4">Founded in 2014 in the heart of Kota Kinabalu, Borneo Warrior Academy is Sabah's most diverse martial arts school. We bring together four living traditions under one roof — taught by instructors certified in Japan, Hong Kong, and internationally.</p>
+      <p class="text-neutral-300 mb-6">Whether you're a parent looking for discipline for your child, an adult seeking fitness, or a fighter chasing competition — there's a place for you on our mats.</p>
+      <ul class="space-y-3 text-sm">
+        <li class="flex gap-3"><span class="text-red-500">◆</span> Certified international instructors</li>
+        <li class="flex gap-3"><span class="text-red-500">◆</span> Kids, teens, and adult programs</li>
+        <li class="flex gap-3"><span class="text-red-500">◆</span> Full-size mats, cage, heavy bags & wooden dummies</li>
+        <li class="flex gap-3"><span class="text-red-500">◆</span> Located 5 mins from KK city centre</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- GALLERY -->
+<section class="py-24 px-6">
+  <div class="max-w-7xl mx-auto">
+    <p class="text-red-500 uppercase tracking-[0.3em] text-sm">Inside the Dojo</p>
+    <h2 class="display text-5xl mt-2 mb-10">Life on the Mats</h2>
+    <div class="grid grid-cols-2 md:grid-cols-4 gap-3">
+      <img src="https://images.unsplash.com/photo-1555597408-26bc8e548a46?auto=format&fit=crop&w=600&q=80" class="h-64 w-full object-cover" alt=""/>
+      <img src="https://images.unsplash.com/photo-1584464491033-06628f3a6b7b?auto=format&fit=crop&w=600&q=80" class="h-64 w-full object-cover" alt=""/>
+      <img src="https://images.unsplash.com/photo-1574267432553-4b4628081c31?auto=format&fit=crop&w=600&q=80" class="h-64 w-full object-cover" alt=""/>
+      <img src="https://images.unsplash.com/photo-1517438476312-10d79c077509?auto=format&fit=crop&w=600&q=80" class="h-64 w-full object-cover" alt=""/>
+    </div>
+  </div>
+</section>
+
+<!-- SCHEDULE -->
+<section id="schedule" class="py-24 px-6 bg-neutral-900">
+  <div class="max-w-7xl mx-auto">
+    <p class="text-red-500 uppercase tracking-[0.3em] text-sm">Weekly Schedule</p>
+    <h2 class="display text-5xl mt-2 mb-10">Train With Us</h2>
+    <div class="overflow-x-auto">
+      <table class="w-full text-left border-collapse">
+        <thead class="border-b border-red-800">
+          <tr class="uppercase text-xs text-neutral-400">
+            <th class="py-4">Day</th><th>Ninjutsu</th><th>MMA</th><th>Karate</th><th>Wing Chun</th>
+          </tr>
+        </thead>
+        <tbody class="text-sm">
+          <tr class="border-b border-neutral-800"><td class="py-4 font-bold">Mon</td><td>7–9 PM</td><td>6–8 PM</td><td>5–6 PM</td><td>—</td></tr>
+          <tr class="border-b border-neutral-800"><td class="py-4 font-bold">Tue</td><td>—</td><td>7–9 PM</td><td>5–6 PM</td><td>6–8 PM</td></tr>
+          <tr class="border-b border-neutral-800"><td class="py-4 font-bold">Wed</td><td>7–9 PM</td><td>6–8 PM</td><td>—</td><td>—</td></tr>
+          <tr class="border-b border-neutral-800"><td class="py-4 font-bold">Thu</td><td>—</td><td>7–9 PM</td><td>5–6 PM</td><td>6–8 PM</td></tr>
+          <tr class="border-b border-neutral-800"><td class="py-4 font-bold">Fri</td><td>7–9 PM</td><td>6–8 PM</td><td>5–6 PM</td><td>—</td></tr>
+          <tr><td class="py-4 font-bold">Sat</td><td>10 AM–12</td><td>9–11 AM</td><td>9–10 AM</td><td>11 AM–1 PM</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</section>
+
+<!-- CTA -->
+<section id="contact" class="cta py-24 px-6">
+  <div class="max-w-4xl mx-auto text-center">
+    <h2 class="display text-5xl md:text-7xl mb-6">Your First Class is on Us</h2>
+    <p class="text-neutral-200 text-lg mb-10 max-w-2xl mx-auto">Step onto the mats at Borneo Warrior Academy. No experience required. No commitment. Just show up and discover the warrior within.</p>
+    <div class="flex flex-col sm:flex-row gap-4 justify-center">
+      <a href="https://wa.me/60168888888" class="bg-green-600 hover:bg-green-700 px-8 py-4 font-bold uppercase">WhatsApp Us</a>
+      <a href="tel:+60888888888" class="bg-red-600 hover:bg-red-700 px-8 py-4 font-bold uppercase">Call +60 88 888 888</a>
+    </div>
+    <div class="mt-12 text-sm text-neutral-300">
+      <p>📍 Lot 12, Jalan Gaya, 88000 Kota Kinabalu, Sabah</p>
+      <p class="mt-1">Open Mon–Sat • 9 AM – 10 PM</p>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="bg-black py-10 px-6 border-t border-red-900/40">
+  <div class="max-w-7xl mx-auto flex flex-col md:flex-row justify-between items-center gap-4">
+    <div class="display text-xl"><span class="text-red-600">BORNEO</span> WARRIOR ACADEMY</div>
+    <p class="text-xs text-neutral-500">© 2026 Borneo Warrior Academy, Kota Kinabalu. All rights reserved.</p>
+    <div class="flex gap-4 text-neutral-400 text-sm">
+      <a href="#" class="hover:text-red-500">Instagram</a>
+      <a href="#" class="hover:text-red-500">Facebook</a>
+      <a href="#" class="hover:text-red-500">TikTok</a>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>
